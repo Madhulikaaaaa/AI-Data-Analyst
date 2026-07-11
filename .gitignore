@@ -1,0 +1,27 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+backend/venv/
+
+# Database
+database/
+*.db
+*.sqlite3
+
+# Uploads
+uploads/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Build files
+dist/
+
+# OS files
+.DS_Store
